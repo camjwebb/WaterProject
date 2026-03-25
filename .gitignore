@@ -1,0 +1,6 @@
+# Visual Studio IDE files
+.vs/
+
+# Build artifacts
+**/bin/
+**/obj/

@@ -1,0 +1,4 @@
+{
+    "appService.defaultWebAppToDeploy": "/subscriptions/571f971b-ce5c-48ca-b431-77caae3001f3/resourceGroups/appsvc_windows_australiaeast/providers/Microsoft.Web/sites/Cameron-WaterProject-Backend",
+    "appService.deploySubpath": "backend\\WaterProject.API\\publish"
+}
